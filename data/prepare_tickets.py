@@ -27,12 +27,12 @@ LLM_SAMPLE = 500
 
 def load_raw() -> pd.DataFrame:
     url = (
-            "https://huggingface.co/datasets/"
-            "bitext/Bitext-customer-support-llm-chatbot-training-dataset/"
-            "resolve/main/"
-            "Bitext_Sample_Customer_Support_Training_Dataset_27K_responses-v11.csv"
-        )
-    
+        "https://huggingface.co/datasets/"
+        "bitext/Bitext-customer-support-llm-chatbot-training-dataset/"
+        "resolve/main/"
+        "Bitext_Sample_Customer_Support_Training_Dataset_27K_responses-v11.csv"
+    )
+
     return pd.read_csv(url)
 
 
