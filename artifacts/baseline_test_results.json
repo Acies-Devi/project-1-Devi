@@ -1,0 +1,37 @@
+{
+    "model": "TF-IDF + Logistic Regression",
+    "configuration": {
+        "algorithm": "LogisticRegression",
+        "feature_extraction": "TfidfVectorizer",
+        "ngram_range": [
+            1,
+            1
+        ],
+        "sublinear_tf": false,
+        "max_features": 100000,
+        "logistic_regression_max_iter": 1000,
+        "training_rows": 17244,
+        "validation_rows": 3695,
+        "selected_using": "Validation dataset"
+    },
+    "full_test": {
+        "approach": "tfidf_logistic_regression",
+        "accuracy": 0.9978354978354979,
+        "macro_f1": 0.998192974130549,
+        "correct_predictions": 3688,
+        "incorrect_predictions": 8,
+        "invalid_predictions": 0,
+        "total_predictions": 3696,
+        "report_path": "C:\\Users\\DEVI.B\\Documents\\Genai-learning\\project-1-Devi\\artifacts\\test_full\\tfidf_logistic_regression_report.txt"
+    },
+    "shared_llm_test": {
+        "approach": "tfidf_logistic_regression",
+        "accuracy": 0.996,
+        "macro_f1": 0.9966552023264282,
+        "correct_predictions": 498,
+        "incorrect_predictions": 2,
+        "invalid_predictions": 0,
+        "total_predictions": 500,
+        "report_path": "C:\\Users\\DEVI.B\\Documents\\Genai-learning\\project-1-Devi\\artifacts\\test_llm\\tfidf_logistic_regression_report.txt"
+    }
+}
