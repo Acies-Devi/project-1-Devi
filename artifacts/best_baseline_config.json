@@ -1,0 +1,11 @@
+{
+    "best_configuration": {
+        "name": "word_unigram",
+        "ngram_range": [
+            1,
+            1
+        ],
+        "sublinear_tf": false
+    },
+    "validation_macro_f1": 0.9970937806816971
+}

@@ -1,0 +1,74 @@
+
+                 MODEL EVALUATION REPORT
+
+1. MODEL INFORMATION
+--------------------
+Model name:             word_unigram
+Algorithm:              Logistic Regression
+Feature extraction:     TF-IDF
+N-gram range:           (1, 1)
+Sublinear TF:           False
+Maximum features:       100000
+
+2. DATASET INFORMATION
+----------------------
+Training dataset:       train.csv
+Training rows:          17244
+
+Validation dataset:     val.csv
+Validation rows:        3695
+
+3. PREDICTION SUMMARY
+---------------------
+Total predictions:      3695
+Correct predictions:    3684
+Incorrect predictions:  11
+Invalid predictions:    0
+
+4. OVERALL PERFORMANCE
+----------------------
+Accuracy:               0.997023 (99.70%)
+Macro F1:                0.997094 (99.71%)
+
+5. CLASSIFICATION REPORT
+------------------------
+              precision    recall  f1-score   support
+
+     ACCOUNT       0.99      1.00      1.00       816
+      CANCEL       0.99      1.00      1.00       143
+     CONTACT       1.00      1.00      1.00       300
+    DELIVERY       0.99      1.00      1.00       249
+    FEEDBACK       1.00      1.00      1.00       299
+     INVOICE       1.00      1.00      1.00       275
+       ORDER       1.00      1.00      1.00       475
+     PAYMENT       1.00      0.98      0.99       299
+      REFUND       1.00      1.00      1.00       393
+    SHIPPING       1.00      1.00      1.00       296
+SUBSCRIPTION       1.00      0.99      1.00       150
+ __INVALID__       0.00      0.00      0.00         0
+
+    accuracy                           1.00      3695
+   macro avg       0.91      0.91      0.91      3695
+weighted avg       1.00      1.00      1.00      3695
+
+
+6. CONFUSION MATRIX
+-------------------
+Rows    = Actual labels
+Columns = Predicted labels
+
+                      Predicted: ACCOUNT  Predicted: CANCEL  Predicted: CONTACT  Predicted: DELIVERY  Predicted: FEEDBACK  Predicted: INVOICE  Predicted: ORDER  Predicted: PAYMENT  Predicted: REFUND  Predicted: SHIPPING  Predicted: SUBSCRIPTION  Predicted: __INVALID__
+Actual: ACCOUNT                      816                  0                   0                    0                    0                   0                 0                   0                  0                    0                        0                       0
+Actual: CANCEL                         0                143                   0                    0                    0                   0                 0                   0                  0                    0                        0                       0
+Actual: CONTACT                        0                  0                 300                    0                    0                   0                 0                   0                  0                    0                        0                       0
+Actual: DELIVERY                       0                  0                   0                  249                    0                   0                 0                   0                  0                    0                        0                       0
+Actual: FEEDBACK                       0                  0                   0                    0                  298                   0                 0                   0                  0                    1                        0                       0
+Actual: INVOICE                        0                  0                   0                    0                    0                 275                 0                   0                  0                    0                        0                       0
+Actual: ORDER                          1                  0                   0                    1                    0                   0               473                   0                  0                    0                        0                       0
+Actual: PAYMENT                        4                  0                   0                    1                    0                   0                 0                 294                  0                    0                        0                       0
+Actual: REFUND                         0                  1                   0                    0                    0                   0                 0                   0                392                    0                        0                       0
+Actual: SHIPPING                       1                  0                   0                    0                    0                   0                 0                   0                  0                  295                        0                       0
+Actual: SUBSCRIPTION                   1                  0                   0                    0                    0                   0                 0                   0                  0                    0                      149                       0
+Actual: __INVALID__                    0                  0                   0                    0                    0                   0                 0                   0                  0                    0                        0                       0
+
+                    END OF REPORT

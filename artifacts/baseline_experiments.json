@@ -1,0 +1,38 @@
+[
+    {
+        "configuration": {
+            "name": "word_unigram",
+            "ngram_range": [
+                1,
+                1
+            ],
+            "sublinear_tf": false
+        },
+        "accuracy": 0.9970230040595399,
+        "macro_f1": 0.9970937806816971
+    },
+    {
+        "configuration": {
+            "name": "word_bigram",
+            "ngram_range": [
+                1,
+                2
+            ],
+            "sublinear_tf": false
+        },
+        "accuracy": 0.9964817320703654,
+        "macro_f1": 0.996743287175374
+    },
+    {
+        "configuration": {
+            "name": "word_bigram_sublinear",
+            "ngram_range": [
+                1,
+                2
+            ],
+            "sublinear_tf": true
+        },
+        "accuracy": 0.9964817320703654,
+        "macro_f1": 0.996743287175374
+    }
+]
