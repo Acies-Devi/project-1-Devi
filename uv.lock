@@ -54,24 +54,16 @@ p1 = [
     { name = "scikit-learn" },
 ]
 
-[package.dev-dependencies]
-dev = [
-    { name = "ruff" },
-]
-
 [package.metadata]
 requires-dist = [
     { name = "datasets", marker = "extra == 'p1'" },
     { name = "pandas", marker = "extra == 'p1'" },
     { name = "pydantic-settings", specifier = ">=2.4" },
     { name = "pytest", marker = "extra == 'dev'", specifier = ">=8.0" },
-    { name = "ruff", marker = "extra == 'dev'", specifier = ">=0.6" },
+    { name = "ruff", marker = "extra == 'dev'", specifier = ">=0.17.5" },
     { name = "scikit-learn", marker = "extra == 'p1'" },
 ]
 provides-extras = ["dev", "p1"]
-
-[package.metadata.requires-dev]
-dev = [{ name = "ruff", specifier = ">=0.17.5" }]
 
 [[package]]
 name = "click"

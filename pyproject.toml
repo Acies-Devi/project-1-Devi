@@ -9,10 +9,9 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-
 dev = [
     "pytest>=8.0",
-    "ruff>=0.6",
+    "ruff>=0.17.5",
 ]
 
 p1 = [
@@ -40,8 +39,3 @@ select = ["E", "F", "I", "B", "UP", "SIM"]
 testpaths = ["tests"]
 pythonpath = ["src"]
 addopts = "-ra"
-
-[dependency-groups]
-dev = [
-    "ruff>=0.17.5",
-]
