@@ -8,14 +8,17 @@ dependencies = [
     "pydantic-settings>=2.4",
 ]
 
-[dependency-groups]
+[project.optional-dependencies]
+
 dev = [
     "pytest>=8.0",
     "ruff>=0.6",
 ]
 
 p1 = [
-    
+    "pandas",
+    "scikit-learn",
+    "datasets",
 ]
 
 [build-system]

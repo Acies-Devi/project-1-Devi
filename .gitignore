@@ -5,3 +5,7 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 dist/
+test_llm.csv
+test.csv
+train.csv
+val.csv
