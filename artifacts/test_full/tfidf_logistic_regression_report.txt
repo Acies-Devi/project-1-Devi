@@ -3,34 +3,33 @@
 
 1. MODEL INFORMATION
 --------------------
-Model name:             tfidf_logistic_regression
-Algorithm:              LogisticRegression
-Feature extraction:     TfidfVectorizer
-N-gram range:           (1, 1)
-Sublinear TF:           False
-Maximum features:       100000
+Model name:              tfidf_logistic_regression
 
-2. DATASET INFORMATION
-----------------------
-Training dataset:       train.csv
-Training rows:          17244
+Algorithm                 LogisticRegression
+Feature Extraction        TfidfVectorizer
+Ngram Range               (1, 1)
+Sublinear Tf              False
+Max Features              100000
+Logistic Regression Max Iter 1000
+Training Rows             17244
+Validation Rows           3695
+Selected Using            Validation dataset
+Dataset                   Full test dataset
+Evaluation Rows           3696
 
-Validation dataset:     val.csv
-Validation rows:        3695
-
-3. PREDICTION SUMMARY
+2. PREDICTION SUMMARY
 ---------------------
-Total predictions:      3696
-Correct predictions:    3688
-Incorrect predictions:  8
-Invalid predictions:    0
+Total predictions:       3696
+Correct predictions:     3688
+Incorrect predictions:   8
+Invalid predictions:     0
 
-4. OVERALL PERFORMANCE
+3. OVERALL PERFORMANCE
 ----------------------
-Accuracy:               0.997835 (99.78%)
-Macro F1:                0.998193 (99.82%)
+Accuracy:                0.997835 (99.78%)
+Macro F1:                 0.998193 (99.82%)
 
-5. CLASSIFICATION REPORT
+4. PER-CLASS PERFORMANCE
 ------------------------
               precision    recall  f1-score   support
 
@@ -45,14 +44,13 @@ Macro F1:                0.998193 (99.82%)
       REFUND       1.00      1.00      1.00       394
     SHIPPING       1.00      0.99      0.99       295
 SUBSCRIPTION       1.00      1.00      1.00       150
- __INVALID__       0.00      0.00      0.00         0
 
     accuracy                           1.00      3696
-   macro avg       0.92      0.91      0.92      3696
+   macro avg       1.00      1.00      1.00      3696
 weighted avg       1.00      1.00      1.00      3696
 
 
-6. CONFUSION MATRIX
+5. CONFUSION MATRIX
 -------------------
 Rows    = Actual labels
 Columns = Predicted labels

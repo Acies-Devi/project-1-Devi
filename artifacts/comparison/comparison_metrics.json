@@ -1,0 +1,17 @@
+{
+    "baseline": {
+        "accuracy": 0.9932885906040269,
+        "macro_f1": 0.9935000451385754,
+        "invalid_predictions": 0
+    },
+    "zero_shot": {
+        "accuracy": 0.8187919463087249,
+        "macro_f1": 0.768624609525205,
+        "invalid_predictions": 4
+    },
+    "few_shot": {
+        "accuracy": 0.9664429530201343,
+        "macro_f1": 0.9607462902977911,
+        "invalid_predictions": 1
+    }
+}
