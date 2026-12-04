@@ -1,0 +1,20 @@
+{
+    "baseline": {
+        "total_tickets": 149,
+        "incorrect_predictions": 1,
+        "correct_predictions": 148,
+        "errors_to_review": 1
+    },
+    "zero_shot": {
+        "total_tickets": 149,
+        "incorrect_predictions": 27,
+        "correct_predictions": 122,
+        "errors_to_review": 20
+    },
+    "few_shot": {
+        "total_tickets": 149,
+        "incorrect_predictions": 5,
+        "correct_predictions": 144,
+        "errors_to_review": 5
+    }
+}

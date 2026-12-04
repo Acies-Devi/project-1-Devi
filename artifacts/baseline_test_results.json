@@ -22,6 +22,258 @@
         "incorrect_predictions": 8,
         "invalid_predictions": 0,
         "total_predictions": 3696,
+        "per_class_metrics": {
+            "ACCOUNT": {
+                "precision": 0.9939172749391727,
+                "recall": 1.0,
+                "f1_score": 0.9969493593654668,
+                "support": 817
+            },
+            "CANCEL": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0,
+                "support": 142
+            },
+            "CONTACT": {
+                "precision": 0.9966777408637874,
+                "recall": 1.0,
+                "f1_score": 0.9983361064891847,
+                "support": 300
+            },
+            "DELIVERY": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0,
+                "support": 249
+            },
+            "FEEDBACK": {
+                "precision": 0.9966777408637874,
+                "recall": 1.0,
+                "f1_score": 0.9983361064891847,
+                "support": 300
+            },
+            "INVOICE": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0,
+                "support": 274
+            },
+            "ORDER": {
+                "precision": 1.0,
+                "recall": 0.9957894736842106,
+                "f1_score": 0.9978902953586498,
+                "support": 475
+            },
+            "PAYMENT": {
+                "precision": 1.0,
+                "recall": 0.99,
+                "f1_score": 0.9949748743718593,
+                "support": 300
+            },
+            "REFUND": {
+                "precision": 1.0,
+                "recall": 0.9974619289340102,
+                "f1_score": 0.9987293519695044,
+                "support": 394
+            },
+            "SHIPPING": {
+                "precision": 0.9965986394557823,
+                "recall": 0.9932203389830508,
+                "f1_score": 0.9949066213921901,
+                "support": 295
+            },
+            "SUBSCRIPTION": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0,
+                "support": 150
+            }
+        },
+        "confusion_matrix": [
+            [
+                817,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                142,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                0,
+                300,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                0,
+                0,
+                249,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                0,
+                0,
+                0,
+                300,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                0,
+                0,
+                0,
+                0,
+                274,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                473,
+                0,
+                0,
+                1,
+                0,
+                0
+            ],
+            [
+                3,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                297,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                393,
+                0,
+                0,
+                0
+            ],
+            [
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                293,
+                0,
+                0
+            ],
+            [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                150,
+                0
+            ],
+            [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "ACCOUNT",
+            "CANCEL",
+            "CONTACT",
+            "DELIVERY",
+            "FEEDBACK",
+            "INVOICE",
+            "ORDER",
+            "PAYMENT",
+            "REFUND",
+            "SHIPPING",
+            "SUBSCRIPTION",
+            "__INVALID__"
+        ],
         "report_path": "C:\\Users\\DEVI.B\\Documents\\Genai-learning\\project-1-Devi\\artifacts\\test_full\\tfidf_logistic_regression_report.txt"
     },
     "shared_llm_test": {
@@ -32,6 +284,258 @@
         "incorrect_predictions": 2,
         "invalid_predictions": 0,
         "total_predictions": 500,
+        "per_class_metrics": {
+            "ACCOUNT": {
+                "precision": 0.990990990990991,
+                "recall": 1.0,
+                "f1_score": 0.995475113122172,
+                "support": 110
+            },
+            "CANCEL": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0,
+                "support": 19
+            },
+            "CONTACT": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0,
+                "support": 41
+            },
+            "DELIVERY": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0,
+                "support": 34
+            },
+            "FEEDBACK": {
+                "precision": 0.9761904761904762,
+                "recall": 1.0,
+                "f1_score": 0.9879518072289156,
+                "support": 41
+            },
+            "INVOICE": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0,
+                "support": 37
+            },
+            "ORDER": {
+                "precision": 1.0,
+                "recall": 0.984375,
+                "f1_score": 0.9921259842519685,
+                "support": 64
+            },
+            "PAYMENT": {
+                "precision": 1.0,
+                "recall": 0.975609756097561,
+                "f1_score": 0.9876543209876543,
+                "support": 41
+            },
+            "REFUND": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0,
+                "support": 53
+            },
+            "SHIPPING": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0,
+                "support": 40
+            },
+            "SUBSCRIPTION": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0,
+                "support": 20
+            }
+        },
+        "confusion_matrix": [
+            [
+                110,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                19,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                0,
+                41,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                0,
+                0,
+                34,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                0,
+                0,
+                0,
+                41,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                0,
+                0,
+                0,
+                0,
+                37,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                63,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                40,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                53,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                40,
+                0,
+                0
+            ],
+            [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                20,
+                0
+            ],
+            [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "ACCOUNT",
+            "CANCEL",
+            "CONTACT",
+            "DELIVERY",
+            "FEEDBACK",
+            "INVOICE",
+            "ORDER",
+            "PAYMENT",
+            "REFUND",
+            "SHIPPING",
+            "SUBSCRIPTION",
+            "__INVALID__"
+        ],
         "report_path": "C:\\Users\\DEVI.B\\Documents\\Genai-learning\\project-1-Devi\\artifacts\\test_llm\\tfidf_logistic_regression_report.txt"
     }
 }
