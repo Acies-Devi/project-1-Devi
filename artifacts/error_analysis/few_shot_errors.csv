@@ -1,6 +1,0 @@
-text,actual_label,predicted_label,error_theme,explanation
-i want information about the termination of my pro account,ACCOUNT,CANCEL,,
-I do not know what to do to earn several of yoru item,ORDER,__INVALID__,,
-have a problem with the termination of a {{Account Type}} account,ACCOUNT,CANCEL,,
-I don't know how to track purchase {{Order Number}},ORDER,SHIPPING,,
-i need assistance checking the ETA of the purchase {{Order Number}},ORDER,DELIVERY,,

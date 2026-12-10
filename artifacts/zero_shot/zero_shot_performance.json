@@ -1,8 +1,0 @@
-{
-    "model": "openai/gpt-oss-120b",
-    "total_requests": 500,
-    "total_input_tokens": 299871,
-    "total_output_tokens": 45885,
-    "average_latency_seconds": 2.545380382398842,
-    "median_latency_seconds": 2.561021100002108
-}
