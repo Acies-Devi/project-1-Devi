@@ -1,0 +1,501 @@
+text,label,intent,raw_response,predicted_label,status,latency_seconds,input_tokens,output_tokens
+"I need to unsubscribe from the newsletter, can yyou help me?",SUBSCRIPTION,newsletter_subscription,SUBSCRIPTION,SUBSCRIPTION,valid,1.4033574999775738,406,7
+I do not know how I can remove the standard account,ACCOUNT,delete_account,ACCOUNT,ACCOUNT,valid,1.4503915999666788,404,5
+want assistance to see what shipment methods are there,DELIVERY,delivery_options,SHIPPING,SHIPPING,valid,1.0313793999957852,402,6
+I wan help speaking with an assistant,CONTACT,contact_human_agent,CONTACT,CONTACT,valid,1.0369819999905303,400,5
+what do I need to do to  submit a delivery address?,SHIPPING,set_up_shipping_address,DELIVERY,DELIVERY,valid,1.0136936000199057,405,6
+i have to sign up to ur newsletter can uhelp me,SUBSCRIPTION,newsletter_subscription,SUBSCRIPTION,SUBSCRIPTION,valid,1.001357899978757,405,7
+changing information on premium account,ACCOUNT,edit_account,ACCOUNT,ACCOUNT,valid,1.251014200039208,398,5
+ihave to locate purchase {{Order Number}} help me,ORDER,track_order,ORDER,ORDER,valid,1.0210532000055537,404,5
+how to check what payment payment modalities ya accrpt,PAYMENT,check_payment_methods,PAYMENT,PAYMENT,valid,1.0791737000108697,403,6
+I do not know what I have to do to cal customer assistance,CONTACT,contact_customer_service,CONTACT,CONTACT,valid,1.2897089999751188,406,5
+I want help shopping an article,ORDER,place_order,ORDER,ORDER,valid,1.190272600040771,399,5
+i have lost  my pwd could i reset it,ACCOUNT,recover_password,ACCOUNT,ACCOUNT,valid,1.1106222000089474,403,5
+i do not know how i can earn several of ur product,ORDER,place_order,ORDER,ORDER,valid,1.0512320999987423,405,5
+where to create a platinum account?,ACCOUNT,create_account,ACCOUNT,ACCOUNT,valid,0.9870189999928698,399,5
+there is an error setting up my shipping address,SHIPPING,set_up_shipping_address,SHIPPING,SHIPPING,valid,2.8337496000458486,402,56
+i dont know how to order several of ur article,ORDER,place_order,ORDER,ORDER,valid,1.1027291000355035,403,5
+can I contact somebody?,CONTACT,contact_human_agent,CONTACT,CONTACT,valid,1.2207535000052303,397,5
+i want help listing the accepted payment options,PAYMENT,check_payment_methods,PAYMENT,PAYMENT,valid,1.2552102000336163,401,6
+I do not know how to acquire a few of your product,ORDER,place_order,ORDER,ORDER,valid,0.9402892999933101,405,5
+I have got to add an article to order {{Order Number}},ORDER,change_order,ORDER,ORDER,valid,1.213999000028707,405,5
+i have got to buy several articles,ORDER,place_order,ORDER,ORDER,valid,1.246463700023014,400,5
+I want assistance to reset the PIN of my  profile,ACCOUNT,recover_password,ACCOUNT,ACCOUNT,valid,1.3181947999983095,404,5
+I do not know how I can download my invoices from {{Person Name}},INVOICE,get_invoice,INVOICE,INVOICE,valid,1.1314193999860436,407,6
+what do I need to do to write an opinion for your products?,FEEDBACK,review,FEEDBACK,FEEDBACK,valid,1.0126027999795042,406,6
+I can't delete an article from order {{Order Number}},ORDER,change_order,ORDER,ORDER,valid,1.3646410999936052,403,5
+I do not know how I can change to the {{Account Type}} account,ACCOUNT,switch_account,ACCOUNT,ACCOUNT,valid,4.505645899975207,408,5
+"I want information about shipping periods, how can I get it?",DELIVERY,delivery_period,SHIPPING,SHIPPING,valid,1.3934980000485666,405,6
+i want information about the termination of my pro account,ACCOUNT,delete_account,CANCEL,CANCEL,valid,1.663475900015328,403,27
+what do I have to do to file a claim?,FEEDBACK,complaint,CONTACT,CONTACT,valid,1.7982597999507561,403,45
+I have got to lodge a consumer complaint,FEEDBACK,complaint,FEEDBACK,FEEDBACK,valid,1.0808696000021882,401,6
+can you help me to see the early termination charges?,CANCEL,check_cancellation_fee,CANCEL,CANCEL,valid,1.0148502999800257,403,6
+"I want to update my shipping address, how to do it?",SHIPPING,change_shipping_address,SHIPPING,SHIPPING,valid,3.2146697000134736,405,65
+what do I have ti do to get a rebate of money?,REFUND,get_refund,REFUND,REFUND,valid,1.1964890999952331,405,6
+I do not know how to take a quick look at bill #85632,INVOICE,check_invoice,INVOICE,INVOICE,valid,1.644588900031522,408,6
+i dont know what i have to do to see the shipment methods,DELIVERY,delivery_options,SHIPPING,SHIPPING,valid,1.23824480001349,406,6
+errors setting a delivery address up,SHIPPING,set_up_shipping_address,DELIVERY,DELIVERY,valid,1.6443315999931656,399,27
+where do I check the reimbursement current status?,REFUND,track_refund,REFUND,REFUND,valid,0.9755092000123113,401,6
+I do not know what to do to earn several of yoru item,ORDER,place_order,ORDER,ORDER,valid,1.4467918000300415,407,19
+how can I see purchase {{Order Number}} current status?,ORDER,track_order,ORDER,ORDER,valid,1.342139100015629,404,5
+help me to restore my account PIN,ACCOUNT,recover_password,ACCOUNT,ACCOUNT,valid,1.37456209998345,400,5
+modifying freemium account,ACCOUNT,edit_account,ACCOUNT,ACCOUNT,valid,1.1109793000505306,399,5
+assistance to track the rebate,REFUND,track_refund,REFUND,REFUND,valid,1.1363161000190303,399,6
+can you help me see the current status of order {{Order Number}}?,ORDER,track_order,ORDER,ORDER,valid,1.4434783000033349,407,5
+ser the bill #37777,INVOICE,check_invoice,INVOICE,INVOICE,valid,1.079372800013516,399,6
+can you help me calling customer service?,CONTACT,contact_customer_service,CONTACT,CONTACT,valid,1.1136574000120163,400,5
+"I have got to see the cancellation penalties, help me",CANCEL,check_cancellation_fee,CANCEL,CANCEL,valid,1.2689153999672271,404,6
+reimbursing {{Refund Amount}} ddollars,REFUND,get_refund,REFUND,REFUND,valid,1.2270989999524318,402,6
+i lost bill #00108 can usend it to me,INVOICE,get_invoice,INVOICE,INVOICE,valid,1.2837870999937877,405,6
+"I have got to leave feedback, could I get some help?",FEEDBACK,review,FEEDBACK,FEEDBACK,valid,1.3556167000206187,405,6
+I'm waiting for a restitution oof {{Currency Symbol}}{{Refund Amount}},REFUND,track_refund,REFUND,REFUND,valid,1.092403699993156,406,6
+how to see the early exit charge?,CANCEL,check_cancellation_fee,CANCEL,CANCEL,valid,1.0358957999851555,400,6
+I try to remove some articles from order {{Order Number}},ORDER,change_order,ORDER,ORDER,valid,1.0339605000335723,404,5
+I don't know how to change the personal information,ACCOUNT,edit_account,ACCOUNT,ACCOUNT,valid,1.4557922999956645,402,5
+want help to leave some feedback about your services,FEEDBACK,review,FEEDBACK,FEEDBACK,valid,1.5046226999838836,402,6
+"I have to see what shipment options you offer, I need help",DELIVERY,delivery_options,SHIPPING,SHIPPING,valid,1.2131712000118569,406,6
+what do I need to do to find my bill #37777?,INVOICE,check_invoice,INVOICE,INVOICE,valid,1.2016606000252068,406,6
+help canceling order {{Order Number}},ORDER,cancel_order,CANCEL,CANCEL,valid,1.3116804999881424,400,6
+want help to switch to the {{Account Type}} account,ACCOUNT,switch_account,ACCOUNT,ACCOUNT,valid,1.1229467999655753,404,5
+what do I need to do to change to the pro account?,ACCOUNT,switch_account,SUBSCRIPTION,SUBSCRIPTION,valid,1.228051999991294,405,7
+need to give a quick look at the invoice #85632,INVOICE,check_invoice,INVOICE,INVOICE,valid,1.076208999962546,405,6
+I need support trying to update my delivery address,SHIPPING,change_shipping_address,SHIPPING,SHIPPING,valid,2.7762658999999985,402,60
+have a problem with the termination of a {{Account Type}} account,ACCOUNT,delete_account,CANCEL,CANCEL,valid,1.0596663999604061,406,6
+where can i obtain a compensation of money,REFUND,get_refund,REFUND,REFUND,valid,0.9518173999967985,401,6
+need help informing of a payment error,PAYMENT,payment_issue,PAYMENT,PAYMENT,valid,1.4304489999776706,400,6
+help m make a claim against ur company,FEEDBACK,complaint,FEEDBACK,FEEDBACK,valid,2.2924159000394866,401,39
+see bill #85632,INVOICE,check_invoice,INVOICE,INVOICE,valid,1.3067543000215665,398,6
+changkng to premium account,ACCOUNT,switch_account,SUBSCRIPTION,SUBSCRIPTION,valid,1.1578568000113592,399,7
+"I have to see the methods for shipping, I need help",DELIVERY,delivery_options,SHIPPING,SHIPPING,valid,1.0530277999932878,405,6
+i need help to retrieve my user pin code,ACCOUNT,recover_password,ACCOUNT,ACCOUNT,valid,1.0070861999993213,402,5
+check my invoices from {{Person Name}},INVOICE,check_invoice,INVOICE,INVOICE,valid,1.0636913999915123,400,6
+help me setting another delivery address up,SHIPPING,set_up_shipping_address,SHIPPING,SHIPPING,valid,3.748853400000371,400,95
+I do not know what I have to do to delete a standard account,ACCOUNT,delete_account,ACCOUNT,ACCOUNT,valid,1.2438660999760032,407,5
+how can i list the allowedd payment options,PAYMENT,check_payment_methods,PAYMENT,PAYMENT,valid,1.2340844999998808,402,6
+check the status of my corporate newsletter subscription,SUBSCRIPTION,newsletter_subscription,SUBSCRIPTION,SUBSCRIPTION,valid,0.974384100001771,401,7
+can uhelp  me talk to an operator,CONTACT,contact_human_agent,CONTACT,CONTACT,valid,1.1623040999984369,402,5
+i dont know how to order several articles,ORDER,place_order,ORDER,ORDER,valid,1.020739700004924,401,5
+I need to see in which cases can I ask for reimbursements,REFUND,check_refund_policy,REFUND,REFUND,valid,1.1503687999793328,406,6
+I need to submit the shipping address,SHIPPING,set_up_shipping_address,SHIPPING,SHIPPING,valid,1.2234295000089332,400,6
+I want assistance to change to the {{Account Type}} account,ACCOUNT,switch_account,ACCOUNT,ACCOUNT,valid,0.9787375999731012,405,5
+help me to check when will my article arrive,DELIVERY,delivery_period,DELIVERY,DELIVERY,valid,1.0250706000369973,402,6
+assistance to unsubscribe from the company newsletter,SUBSCRIPTION,newsletter_subscription,SUBSCRIPTION,SUBSCRIPTION,valid,1.0063784000230953,401,7
+"I have to submit a shipping address, how do I do it?",SHIPPING,set_up_shipping_address,SHIPPING,SHIPPING,valid,1.1476100999861956,406,6
+where to check when will my product arrive?,DELIVERY,delivery_period,DELIVERY,DELIVERY,valid,1.0963589000166394,401,6
+i have got to restore my user pwd,ACCOUNT,recover_password,ACCOUNT,ACCOUNT,valid,1.0277657000115141,401,5
+unsubscribe from company newsletter,SUBSCRIPTION,newsletter_subscription,SUBSCRIPTION,SUBSCRIPTION,valid,2.717032099957578,397,48
+how can i check the current status of my compensation,REFUND,track_refund,REFUND,REFUND,valid,1.3673149000387639,403,6
+I need help to modify order {{Order Number}},ORDER,change_order,ORDER,ORDER,valid,0.9706281999824569,402,5
+check order status,ORDER,track_order,ORDER,ORDER,valid,1.208021699974779,396,5
+could i cancel the company bloody newsletter subscription,SUBSCRIPTION,newsletter_subscription,CANCEL,CANCEL,valid,1.0210838000057265,401,6
+where do i check how long it takes for my shipment to arrive,DELIVERY,delivery_period,DELIVERY,DELIVERY,valid,1.0656241999822669,406,6
+I do not know how I can purchase an article,ORDER,place_order,ORDER,ORDER,valid,1.0713602000032552,403,5
+need help checking what hours customerservice available is,CONTACT,contact_customer_service,CONTACT,CONTACT,valid,1.0494176999782212,402,5
+help me obtaining a compensation of money,REFUND,get_refund,REFUND,REFUND,valid,1.2125591000076383,400,6
+i do nmot know what to do to change my delivery address,SHIPPING,change_shipping_address,ORDER,ORDER,valid,1.1666214999859221,406,5
+need assistance shopping some of your product,ORDER,place_order,ORDER,ORDER,valid,1.7562232000054792,400,5
+help seeing invoice #00108,INVOICE,check_invoice,INVOICE,INVOICE,valid,1.2168951999628916,399,6
+how can I change my personal data?,ACCOUNT,edit_account,ACCOUNT,ACCOUNT,valid,1.0251760000246577,400,5
+i get an error when i try to make a transfer report it,PAYMENT,payment_issue,PAYMENT,PAYMENT,valid,1.1042421000311151,406,6
+how can i find information about my key recovery,ACCOUNT,recover_password,ACCOUNT,ACCOUNT,valid,1.175439600017853,402,5
+I want help notifying of an issue with payments,PAYMENT,payment_issue,PAYMENT,PAYMENT,valid,1.0379042000276968,402,6
+check at what time I can call customer support,CONTACT,contact_customer_service,CONTACT,CONTACT,valid,1.4159936999785714,402,5
+i have paid {{Currency Symbol}}{{Refund Amount}} ofr this product i need my money back,REFUND,get_refund,REFUND,REFUND,valid,1.0533744999556802,412,6
+updating information on gold account,ACCOUNT,edit_account,ACCOUNT,ACCOUNT,valid,1.0461833999725059,399,5
+I need assistance trying to modify the shipping address,SHIPPING,change_shipping_address,SHIPPING,SHIPPING,valid,3.962297900056001,402,94
+i need assistance seeing how soon can i expect the delivery,DELIVERY,delivery_period,DELIVERY,DELIVERY,valid,1.0903276999597438,404,6
+i dont know how to speak with customer service,CONTACT,contact_customer_service,CONTACT,CONTACT,valid,1.0101211000001058,402,5
+how to inform of a problem with online payments?,PAYMENT,payment_issue,CONTACT,CONTACT,valid,1.638951700006146,402,30
+I want help to demand a rebate of money,REFUND,get_refund,REFUND,REFUND,valid,1.0458390000276268,402,6
+where can i check ur reimbursement policy,REFUND,check_refund_policy,REFUND,REFUND,valid,0.986968600016553,400,6
+help to see when will my package arrive,DELIVERY,delivery_period,DELIVERY,DELIVERY,valid,1.1873316999990493,401,6
+can ya help me getting hte bloody invoice from {{Person Name}},INVOICE,get_invoice,INVOICE,INVOICE,valid,1.1788480000104755,406,6
+want hep to speak with a live agent,CONTACT,contact_human_agent,CONTACT,CONTACT,valid,0.999801900004968,401,5
+i have to write an opinion for a service,FEEDBACK,review,FEEDBACK,FEEDBACK,valid,1.6156500999932177,402,6
+can ya tell me what payment payment modalities ya accept,PAYMENT,check_payment_methods,PAYMENT,PAYMENT,valid,1.2237954999436624,403,6
+do uhave a toll-free customer assistance phone number,CONTACT,contact_customer_service,CONTACT,CONTACT,valid,1.073617500020191,403,5
+can ya help me contact an operator,CONTACT,contact_human_agent,CONTACT,CONTACT,valid,1.195608199981507,400,5
+I don't know how to track purchase {{Order Number}},ORDER,track_order,ORDER,ORDER,valid,1.2133021000190638,403,5
+where to check the options for shipment,DELIVERY,delivery_options,SHIPPING,SHIPPING,valid,1.0924057000083849,400,6
+where to set up another delivery address?,SHIPPING,set_up_shipping_address,ACCOUNT,ACCOUNT,valid,3.7469496999983676,400,57
+I need informarion about editing my delivery address,SHIPPING,change_shipping_address,SHIPPING,SHIPPING,valid,3.1072225000243634,402,106
+i need assistance listing the payment omdalities,PAYMENT,check_payment_methods,PAYMENT,PAYMENT,valid,1.3308869999600574,402,6
+i dont know what i nede to do to get the bill #00108,INVOICE,get_invoice,INVOICE,INVOICE,valid,1.0621441000257619,409,6
+help me see in what cases can I ask for a refund,REFUND,check_refund_policy,REFUND,REFUND,valid,0.9848975999630056,405,6
+can you help me purchasing something?,ORDER,place_order,ORDER,ORDER,valid,1.0065853000269271,399,5
+"I would like to edit my goddamn user, will you help me?",ACCOUNT,edit_account,ACCOUNT,ACCOUNT,valid,1.023193100001663,408,5
+can I track the reimbursement?,REFUND,track_refund,REFUND,REFUND,valid,1.2309791999869049,398,6
+I don't know how I can speak to a human agent,CONTACT,contact_human_agent,CONTACT,CONTACT,valid,1.0491601999965496,404,5
+help me cancelling my newsletter subscription,SUBSCRIPTION,newsletter_subscription,CANCEL,CANCEL,valid,1.0812638000352308,399,6
+I want assistance earning some of your product,ORDER,place_order,ORDER,ORDER,valid,1.0220866999588907,401,5
+I can't speak to an operator,CONTACT,contact_human_agent,CONTACT,CONTACT,valid,1.0145960000227205,399,5
+can you help me to take a quick look at my bill #85632?,INVOICE,check_invoice,INVOICE,INVOICE,valid,1.1304659000015818,408,6
+I am waiting for a refund of {{Refund Amount}} dollars,REFUND,track_refund,REFUND,REFUND,valid,1.0486528999754228,405,6
+i need assistance checking the ETA of the purchase {{Order Number}},ORDER,track_order,DELIVERY,DELIVERY,valid,1.266322300012689,405,6
+i have a problem setting a secondary shipping address up,SHIPPING,set_up_shipping_address,ACCOUNT,ACCOUNT,valid,1.562783400004264,403,5
+i dont know what i have to do to receive ur newsletter,SUBSCRIPTION,newsletter_subscription,SUBSCRIPTION,SUBSCRIPTION,valid,1.1424801000393927,405,7
+I try to speak to a person,CONTACT,contact_human_agent,CONTACT,CONTACT,valid,1.181752400007099,400,5
+how can I acquire a product?,ORDER,place_order,ORDER,ORDER,valid,1.1728059999877587,399,5
+i do not know what to do to look for thebill #00108,INVOICE,check_invoice,INVOICE,INVOICE,valid,0.989878399996087,408,6
+can you help me to download my invoice #37777?,INVOICE,get_invoice,INVOICE,INVOICE,valid,1.0429351999773644,404,6
+"I want to update order {{Order Number}}, how do I do it?",ORDER,change_order,ORDER,ORDER,valid,1.0295938000199385,407,5
+can you help me to close my {{Account Category}} account?,ACCOUNT,delete_account,ACCOUNT,ACCOUNT,valid,1.1360403000144288,405,5
+i have problems setting the new delivery address up,SHIPPING,set_up_shipping_address,ACCOUNT,ACCOUNT,valid,1.102178700035438,402,5
+is it possible to download my invoice from {{Person Name}},INVOICE,get_invoice,INVOICE,INVOICE,valid,1.039039600000251,404,6
+"I want to check the payment modalities, I need  help",PAYMENT,check_payment_methods,PAYMENT,PAYMENT,valid,1.2881940999650396,405,6
+"I have to close a {{Account Category}} account, will you help me?",ACCOUNT,delete_account,ACCOUNT,ACCOUNT,valid,1.0668276000069454,408,5
+"I have got to acquire some of your article, I need help",ORDER,place_order,ORDER,ORDER,valid,1.1282268000068143,406,5
+I do not know what I need to do to ask for a compensation,REFUND,get_refund,REFUND,REFUND,valid,1.0656710999901406,407,6
+i cant register can ya help me to report a signup error,ACCOUNT,registration_problems,ACCOUNT,ACCOUNT,valid,1.2457389999763109,405,5
+i do not know how to retrieve the pass of my user,ACCOUNT,recover_password,ACCOUNT,ACCOUNT,valid,1.3781938999891281,405,5
+i  dont know how to check the early exit penalty,CANCEL,check_cancellation_fee,CANCEL,CANCEL,valid,1.3132725000032224,404,6
+need to give a quick look at the invoice from {{Person Name}},INVOICE,check_invoice,INVOICE,INVOICE,valid,1.4410059000365436,406,6
+problem with a forgotten access key,ACCOUNT,recover_password,ACCOUNT,ACCOUNT,valid,1.262434399977792,399,5
+i dont know how to cancel order {{Order Number}},ORDER,cancel_order,CANCEL,CANCEL,valid,1.159569899959024,403,6
+need help getting the bill from  {{Person Name}},INVOICE,get_invoice,INVOICE,INVOICE,valid,1.2841866999515332,403,6
+"I have to check the early exit charge, I need help",CANCEL,check_cancellation_fee,CANCEL,CANCEL,valid,1.1177836999995634,405,6
+"I have to see in which cases can I ask for refunds, help me",REFUND,check_refund_policy,REFUND,REFUND,valid,1.2229971999768168,408,6
+need to make a complaint,FEEDBACK,complaint,FEEDBACK,FEEDBACK,valid,0.9982449999661185,398,6
+is there a way to send a review for ur services,FEEDBACK,review,FEEDBACK,FEEDBACK,valid,1.0597459000418894,404,6
+help me to check how long it takes for my delivery to arrive,DELIVERY,delivery_period,DELIVERY,DELIVERY,valid,1.0239723999984562,406,6
+how can I recover the key of my user?,ACCOUNT,recover_password,ACCOUNT,ACCOUNT,valid,0.990317799965851,402,5
+i need help seeing the canclelation charge,CANCEL,check_cancellation_fee,CANCEL,CANCEL,valid,2.4520280999713577,402,30
+I want help canceling purchase {{Order Number}},ORDER,cancel_order,CANCEL,CANCEL,valid,1.010679600003641,402,6
+accepted payment methods,PAYMENT,check_payment_methods,PAYMENT,PAYMENT,valid,1.4763821000233293,396,6
+i have got to leave a review for a product i nee help,FEEDBACK,review,FEEDBACK,FEEDBACK,valid,1.1952533000148833,406,6
+see cancellation charge,CANCEL,check_cancellation_fee,CANCEL,CANCEL,valid,1.1393274000147358,396,6
+I need help to see what hours customer service available is,CONTACT,contact_customer_service,CONTACT,CONTACT,valid,1.180141700024251,404,5
+wanna use the gold profile how can i do it,ACCOUNT,switch_account,ACCOUNT,ACCOUNT,valid,1.299440200033132,404,5
+I need information about the cancellation of a {{Account Type}} account,ACCOUNT,delete_account,CANCEL,CANCEL,valid,1.2235410999855958,406,6
+assistance seeing how soon can i expect the item,DELIVERY,delivery_period,DELIVERY,DELIVERY,valid,1.0508440000121482,403,6
+do you have a method to submit a review for your products?,FEEDBACK,review,FEEDBACK,FEEDBACK,valid,1.100685599958524,405,6
+i dont know what to do to request a reimbursement of money,REFUND,get_refund,REFUND,REFUND,valid,1.176742399984505,405,6
+i cannot findthe termination penalty,CANCEL,check_cancellation_fee,CANCEL,CANCEL,valid,1.0096710000070743,399,6
+I want assistance switching to the standard account,ACCOUNT,switch_account,ACCOUNT,ACCOUNT,valid,2.6670581999933347,401,27
+i have a trouble entering my secondary delivery address,SHIPPING,set_up_shipping_address,ACCOUNT,ACCOUNT,valid,1.1795906000188552,402,5
+help me to report problems with a signup,ACCOUNT,registration_problems,ACCOUNT,ACCOUNT,valid,1.2264003999880515,401,5
+information about a forgotten access key,ACCOUNT,recover_password,ACCOUNT,ACCOUNT,valid,1.0277929999865592,399,5
+"I have paid {{Currency Symbol}}{{Refund Amount}} for an order, how oculd I receive a refund?",REFUND,get_refund,REFUND,REFUND,valid,1.1177296999958344,415,6
+wanna see order {{Order Number}} status help me,ORDER,track_order,ORDER,ORDER,valid,1.37901990005048,404,5
+I'm trying to see ur reimbursement policy,REFUND,check_refund_policy,REFUND,REFUND,valid,1.1457452999893576,400,6
+I have problems setting a new delivery address up,SHIPPING,set_up_shipping_address,ACCOUNT,ACCOUNT,valid,1.0192632999969646,402,5
+"I want to see the early exit charge, how can I do it?",CANCEL,check_cancellation_fee,CANCEL,CANCEL,valid,1.194710900017526,407,6
+i have got to talk with somebody,CONTACT,contact_human_agent,CONTACT,CONTACT,valid,1.0586076999898069,400,5
+"I need to shop a few of your product, how can I do it?",ORDER,place_order,ORDER,ORDER,valid,1.041890099993907,408,5
+"I want to delete a {{Account Type}} account, help me",ACCOUNT,delete_account,ACCOUNT,ACCOUNT,valid,1.06733059999533,406,5
+correcting info on {{Account Type}} aqccount,ACCOUNT,edit_account,ACCOUNT,ACCOUNT,valid,1.0810022000223398,404,5
+checking the available methods for shipment,DELIVERY,delivery_options,SHIPPING,SHIPPING,valid,1.2311566999997012,399,6
+I habe got to file a complaint,FEEDBACK,complaint,FEEDBACK,FEEDBACK,valid,1.0253744999645278,400,6
+open a damn {{Account Type}} account for my father,ACCOUNT,create_account,ACCOUNT,ACCOUNT,valid,1.037488600006327,404,5
+can I swap some items o order {{Order Number}}?,ORDER,change_order,ORDER,ORDER,valid,1.0488536999910139,404,5
+I have to check when my bloody package is going to arrive,DELIVERY,delivery_period,DELIVERY,DELIVERY,valid,1.0521982000209391,405,6
+help me see in which situations cani ask to be refunded,REFUND,check_refund_policy,REFUND,REFUND,valid,1.0092414000537246,405,6
+want assistance to see the payment modalities,PAYMENT,check_payment_methods,PAYMENT,PAYMENT,valid,1.1061511000152677,400,6
+show me bill #12588,INVOICE,check_invoice,INVOICE,INVOICE,valid,1.1186902999761514,399,6
+is there an address to send some feedback for your company?,FEEDBACK,review,CONTACT,CONTACT,valid,1.0282456999993883,404,5
+"I can't register, how could I report signup problems?",ACCOUNT,registration_problems,ACCOUNT,ACCOUNT,valid,3.4769549000193365,403,83
+could I check in what cases can I ask to be reimbursed?,REFUND,check_refund_policy,REFUND,REFUND,valid,1.1688387000467628,406,6
+"I have paid {{Currency Symbol}}{{Refund Amount}} for a product, I have to get a rebate",REFUND,get_refund,REFUND,REFUND,valid,1.0462886999594048,413,6
+rebate  {{Currency Symbol}}{{Refund Amount}},REFUND,get_refund,REFUND,REFUND,valid,1.072960100020282,402,6
+"I have to see how long reimbursements take, how can I do it?",REFUND,check_refund_policy,REFUND,REFUND,valid,1.1050596999702975,408,6
+see bill #00108,INVOICE,check_invoice,INVOICE,INVOICE,valid,1.1033889999962412,398,6
+I need help buying several of your article,ORDER,place_order,ORDER,ORDER,valid,1.1443621999933384,401,5
+assistance seeing what payment payment modalitiesare allowed,PAYMENT,check_payment_methods,PAYMENT,PAYMENT,valid,1.1348661999800242,402,6
+I don't know how I can close a {{Account Category}} account,ACCOUNT,delete_account,ACCOUNT,ACCOUNT,valid,0.9670977999921888,406,5
+I have got to notify of goddamn issues with online payment,PAYMENT,payment_issue,PAYMENT,PAYMENT,valid,0.9866208999883384,406,6
+I am trying to list the allowed payment methods,PAYMENT,check_payment_methods,PAYMENT,PAYMENT,valid,1.228308499965351,402,6
+how to use the standard account?,ACCOUNT,switch_account,ACCOUNT,ACCOUNT,valid,0.9918260000413284,399,5
+how to create a platinum account for my fiance?,ACCOUNT,create_account,ACCOUNT,ACCOUNT,valid,1.1483956999727525,402,5
+"I need to report a payment error, how can I do it?",PAYMENT,payment_issue,PAYMENT,PAYMENT,valid,1.1486327000311576,406,6
+i expect a rebate of {{Currency Symbol}}{{Refund Amount}},REFUND,track_refund,REFUND,REFUND,valid,0.9957979000173509,404,6
+I don't know how to sybmit my secondary delivery address,SHIPPING,set_up_shipping_address,ACCOUNT,ACCOUNT,valid,1.038887100003194,405,5
+i need assistance to report problems with online payments,PAYMENT,payment_issue,PAYMENT,PAYMENT,valid,1.1618997000041418,402,6
+I don't know how to download my invoice #37777,INVOICE,get_invoice,INVOICE,INVOICE,valid,1.0001608000020497,404,6
+change data on premium account,ACCOUNT,edit_account,ACCOUNT,ACCOUNT,valid,0.9963883999735117,398,5
+can utell me about the corporate newsletter subscription,SUBSCRIPTION,newsletter_subscription,SUBSCRIPTION,SUBSCRIPTION,valid,0.9996541999862529,402,7
+I'm trying to see my refund current status,REFUND,track_refund,REFUND,REFUND,valid,1.377440599957481,401,6
+what do i have to do to submit the shipping address,SHIPPING,set_up_shipping_address,SHIPPING,SHIPPING,valid,1.6401152999605983,404,29
+I call to see the shipping methods,DELIVERY,delivery_options,SHIPPING,SHIPPING,valid,1.0820331000140868,400,6
+i have to reset my pwd can ya hepl me,ACCOUNT,recover_password,ACCOUNT,ACCOUNT,valid,0.9946978000225499,404,5
+i do not know how i can acquire several prdoucts,ORDER,place_order,ORDER,ORDER,valid,0.9587164999684319,405,5
+i have to change the personal data can ya help me,ACCOUNT,edit_account,ACCOUNT,ACCOUNT,valid,1.1204925999627449,404,5
+help checking the ETA of the purchase {{Order Number}},ORDER,track_order,DELIVERY,DELIVERY,valid,1.2543015000410378,403,6
+wanna swap some items of order {{Order Number}},ORDER,change_order,ORDER,ORDER,valid,1.1971797999576665,403,5
+assistance checking the withdrawal penalties,CANCEL,check_cancellation_fee,CANCEL,CANCEL,valid,2.903124400007073,399,48
+where is purechase {{Order Number}},ORDER,track_order,DELIVERY,DELIVERY,valid,1.2636407999671064,401,6
+how to see the allowed payment modalities?,PAYMENT,check_payment_methods,PAYMENT,PAYMENT,valid,1.0607200000085868,400,6
+where to check te termination charges,CANCEL,check_cancellation_fee,CANCEL,CANCEL,valid,1.3901755000115372,399,6
+i have to find my invoice #12588 how todo it,INVOICE,check_invoice,INVOICE,INVOICE,valid,1.3810820000362583,405,6
+I need to switch several items of order {{Order Number}},ORDER,change_order,ORDER,ORDER,valid,1.0916670999722555,404,5
+i want help to solve an issue with payments,PAYMENT,payment_issue,PAYMENT,PAYMENT,valid,1.009695400018245,402,6
+i do not know how to speak with sommeone,CONTACT,contact_human_agent,CONTACT,CONTACT,valid,1.0759728000266477,403,5
+can you help me getting bill #85632?,INVOICE,get_invoice,INVOICE,INVOICE,valid,1.1820958000025712,402,6
+i do not know what i have to do to obtain a rebate,REFUND,get_refund,REFUND,REFUND,valid,0.9106616000062786,406,6
+how can I change some articles of order {{Order Number}}?,ORDER,change_order,ORDER,ORDER,valid,1.0502016000100411,405,5
+i dont know how to inform of a payment error,PAYMENT,payment_issue,PAYMENT,PAYMENT,valid,3.3654370000003837,403,67
+i want assistance to submit my feedback for a service,FEEDBACK,review,FEEDBACK,FEEDBACK,valid,1.0292203000281006,403,6
+"I want to modify the info on my user, I need assistance",ACCOUNT,edit_account,ACCOUNT,ACCOUNT,valid,1.1200177999562584,406,5
+i want assistance notifying of an registration issue,ACCOUNT,registration_problems,ACCOUNT,ACCOUNT,valid,1.2039717999869026,401,5
+wanna edit my user info how to do it,ACCOUNT,edit_account,ACCOUNT,ACCOUNT,valid,0.9866292999940924,403,5
+where can I submit the bloody shipping address?,SHIPPING,set_up_shipping_address,SHIPPING,SHIPPING,valid,1.1975452000042424,401,6
+need help to speak with somebody,CONTACT,contact_human_agent,CONTACT,CONTACT,valid,1.0305571000208147,399,5
+correct details on {{Account Category}} account,ACCOUNT,edit_account,ACCOUNT,ACCOUNT,valid,1.1127342999679968,401,5
+I need to see how soon can I expect my product,DELIVERY,delivery_period,DELIVERY,DELIVERY,valid,1.129884800000582,404,6
+want assistance to make a purchse,ORDER,place_order,ORDER,ORDER,valid,1.1084708999842405,400,5
+I cannot enter the new delivery address,SHIPPING,set_up_shipping_address,SHIPPING,SHIPPING,valid,2.7192450999864377,400,57
+I have an issue with the online registration,ACCOUNT,registration_problems,ACCOUNT,ACCOUNT,valid,1.0470525000127964,401,5
+how can I see how soon can I expect my goddamn delivery?,DELIVERY,delivery_period,DELIVERY,DELIVERY,valid,1.368347299983725,407,6
+how to correct the data on my user account?,ACCOUNT,edit_account,ACCOUNT,ACCOUNT,valid,1.2443187999888323,402,5
+i dont know how to notify of a registration problem,ACCOUNT,registration_problems,CONTACT,CONTACT,valid,1.1160664000199176,403,5
+i dont know what to do to correct the delivery address,SHIPPING,change_shipping_address,SHIPPING,SHIPPING,valid,2.855839499970898,404,64
+assistance adding some items to purchase {{Order Number}},ORDER,change_order,ORDER,ORDER,valid,1.095294400001876,403,5
+help seeing what hours customer assistance available is,CONTACT,contact_customer_service,CONTACT,CONTACT,valid,1.038262800022494,401,5
+updating info on {{Account Category}} account,ACCOUNT,edit_account,ACCOUNT,ACCOUNT,valid,1.064023900020402,402,5
+I want to set up my secondary shipping address,SHIPPING,set_up_shipping_address,ACCOUNT,ACCOUNT,valid,1.2365364000434056,402,5
+"I have got to check your payment methods, I need assistance",PAYMENT,check_payment_methods,PAYMENT,PAYMENT,valid,1.2338509000255726,405,6
+have a problem with the cancellation of my gold account,ACCOUNT,delete_account,CANCEL,CANCEL,valid,0.9865189999691211,403,6
+I want assistance entering the new delivery address,SHIPPING,set_up_shipping_address,SHIPPING,SHIPPING,valid,5.302765399974305,401,201
+I need assistance recovering the PIN code of my account,ACCOUNT,recover_password,ACCOUNT,ACCOUNT,valid,1.4697936000302434,403,5
+I need help to file a damn reclamation against your company,FEEDBACK,complaint,FEEDBACK,FEEDBACK,valid,1.154130199982319,405,6
+I'm trying ot lodge a consumer complaint against ur company,FEEDBACK,complaint,FEEDBACK,FEEDBACK,valid,1.1505315000540577,403,6
+I'm trying to demand a rebate of my money,REFUND,get_refund,REFUND,REFUND,valid,1.100515500002075,402,6
+I'm looking for information about creating standard accounts,ACCOUNT,create_account,ACCOUNT,ACCOUNT,valid,1.0719816000200808,401,5
+"I wwould like to see your damn money back policy, help me",REFUND,check_refund_policy,REFUND,REFUND,valid,1.309170600026846,407,6
+mldifying gold account,ACCOUNT,edit_account,ACCOUNT,ACCOUNT,valid,1.6951771000167355,398,28
+problem with {{Account Category}} acconut removals,ACCOUNT,delete_account,ACCOUNT,ACCOUNT,valid,1.0056357000139542,404,5
+where do I recover the PIN of my account?,ACCOUNT,recover_password,ACCOUNT,ACCOUNT,valid,0.9944131000083871,402,5
+tell me more about subscribing to your corporate newsletter,SUBSCRIPTION,newsletter_subscription,SUBSCRIPTION,SUBSCRIPTION,valid,1.1539682000293396,402,7
+can you help me seeing the accetped payment methods?,PAYMENT,check_payment_methods,PAYMENT,PAYMENT,valid,1.2314803999615833,404,6
+I don't know how to make a claim,FEEDBACK,complaint,FEEDBACK,FEEDBACK,valid,3.340709300013259,401,65
+can you hlp me seeing when my product is going to arrive?,DELIVERY,delivery_period,DELIVERY,DELIVERY,valid,0.9645890999818221,406,6
+notify of problems creating user,ACCOUNT,registration_problems,ACCOUNT,ACCOUNT,valid,1.185416400025133,398,5
+help me seeing your damn refund policy,REFUND,check_refund_policy,REFUND,REFUND,valid,1.0071749999769963,400,6
+i want assistance reporting errors with a signup,ACCOUNT,registration_problems,ACCOUNT,ACCOUNT,valid,1.2586592999869026,401,5
+need to create an {{Account Type}} account,ACCOUNT,create_account,ACCOUNT,ACCOUNT,valid,1.263260000036098,402,5
+could you help me modify the shipping address?,SHIPPING,change_shipping_address,SHIPPING,SHIPPING,valid,3.584159899968654,401,77
+i cannot find the early termination fees,CANCEL,check_cancellation_fee,CANCEL,CANCEL,valid,1.0599892000318505,400,6
+I don't know what I have to do to close a standard account,ACCOUNT,delete_account,ACCOUNT,ACCOUNT,valid,1.0230446999776177,406,5
+help me to list ur available payment options,PAYMENT,check_payment_methods,PAYMENT,PAYMENT,valid,1.192506699997466,401,6
+I can't retrieve the password of my user account,ACCOUNT,recover_password,ACCOUNT,ACCOUNT,valid,0.9640137999667786,402,5
+see the ETA of purchase {{Order Number}},ORDER,track_order,DELIVERY,DELIVERY,valid,1.055933700001333,401,6
+could you help me talking with somebody?,CONTACT,contact_human_agent,CONTACT,CONTACT,valid,1.0794219999806955,400,5
+ihave a problem entering my new delivery address,SHIPPING,set_up_shipping_address,ACCOUNT,ACCOUNT,valid,1.1854443000047468,402,5
+"I lost my bill from {{Person Name}}, will you show it to me?",INVOICE,check_invoice,INVOICE,INVOICE,valid,0.9850883000181057,408,6
+can you help me to change to the goddamn pro account?,ACCOUNT,switch_account,SUBSCRIPTION,SUBSCRIPTION,valid,1.0223936999682337,406,7
+I am trying to find information about a forgotten PIN code,ACCOUNT,recover_password,ACCOUNT,ACCOUNT,valid,1.070070800022222,404,5
+is there an section to send my feedback for a product,FEEDBACK,review,FEEDBACK,FEEDBACK,valid,1.1701944000087678,404,6
+I don't know what to do to look for bill #37777,INVOICE,check_invoice,INVOICE,INVOICE,valid,1.3591055999859236,406,6
+I want assistance lodging a reclamation,FEEDBACK,complaint,FEEDBACK,FEEDBACK,valid,1.6388498999876902,400,25
+"I would like to check the delivery options, how to do it?",DELIVERY,delivery_options,SHIPPING,SHIPPING,valid,0.994295799988322,406,6
+contact someone,CONTACT,contact_human_agent,CONTACT,CONTACT,valid,1.0110676999902353,395,5
+I have problems with {{Account Type}} account removal,ACCOUNT,delete_account,ACCOUNT,ACCOUNT,valid,1.008906900009606,403,5
+I need assistance retsoring the fucking key of my user,ACCOUNT,recover_password,ACCOUNT,ACCOUNT,valid,1.1057857999694534,405,5
+can you help me check the allowed payment methods?,PAYMENT,check_payment_methods,PAYMENT,PAYMENT,valid,1.3473024999839254,402,6
+how do I check if there are any updates on my rebate?,REFUND,track_refund,REFUND,REFUND,valid,1.0048686999944039,405,6
+can you show me what goddamn payment options you accept?,PAYMENT,check_payment_methods,PAYMENT,PAYMENT,valid,1.0439493000158109,405,6
+"I can't register, help to inform of a signup issue",ACCOUNT,registration_problems,ACCOUNT,ACCOUNT,valid,1.1026048000203446,404,5
+I do not know how I can list the payment modalities,PAYMENT,check_payment_methods,PAYMENT,PAYMENT,valid,1.0636969999759458,404,6
+what do I have to do to demand reimbursements of my money?,REFUND,get_refund,REFUND,REFUND,valid,0.9912061999784783,406,6
+I have a problem with opening a {{Account Category}} account,ACCOUNT,create_account,ACCOUNT,ACCOUNT,valid,1.1250053999829106,405,5
+i have a trouble trying to correct my address,SHIPPING,change_shipping_address,ACCOUNT,ACCOUNT,valid,1.4496990999905393,402,5
+wanna find the bills from {{Person Name}} could i get somw help,INVOICE,check_invoice,INVOICE,INVOICE,valid,1.1930157999740914,409,6
+change purxhase {{Order Number}},ORDER,change_order,ORDER,ORDER,valid,0.9101548999897204,400,5
+i dont know what to do to restore the pass of my account,ACCOUNT,recover_password,ACCOUNT,ACCOUNT,valid,1.019043700012844,406,5
+i need information about the termination of a {{Account Category}} acount,ACCOUNT,delete_account,CANCEL,CANCEL,valid,1.3628141000517644,407,6
+can you show me what bloody methods for delivery are there?,DELIVERY,delivery_options,SHIPPING,SHIPPING,valid,1.042938900005538,404,6
+i wan help to cancel purchase {{Order Number}},ORDER,cancel_order,CANCEL,CANCEL,valid,1.244121499999892,402,6
+I need to order some articles,ORDER,place_order,ORDER,ORDER,valid,1.0493579000467435,399,5
+is it possible to notify of troubles with online payments?,PAYMENT,payment_issue,PAYMENT,PAYMENT,valid,2.2115991999744438,403,54
+help to see the accepted payment options,PAYMENT,check_payment_methods,PAYMENT,PAYMENT,valid,1.0475095000001602,400,6
+getbills from {{Person Name}},INVOICE,get_invoice,INVOICE,INVOICE,valid,1.2488152000005357,400,6
+I need assistance unsubscribing to the newsletter,SUBSCRIPTION,newsletter_subscription,SUBSCRIPTION,SUBSCRIPTION,valid,4.140723999997135,402,85
+what do I need to do to cancel order {{Order Number}}?,ORDER,cancel_order,CANCEL,CANCEL,valid,1.079417300003115,406,6
+I want assistance to talk with a human agent,CONTACT,contact_human_agent,CONTACT,CONTACT,valid,0.954609900014475,402,5
+how could I edit my goddamn account?,ACCOUNT,edit_account,ACCOUNT,ACCOUNT,valid,1.0810650000348687,402,5
+how do I order somearticles?,ORDER,place_order,ORDER,ORDER,valid,1.114594200043939,399,5
+I try to speak with an operator,CONTACT,contact_human_agent,CONTACT,CONTACT,valid,1.175362900015898,400,5
+how do I report an issue with online payment?,PAYMENT,payment_issue,PAYMENT,PAYMENT,valid,3.797980999981519,402,78
+check the current status of purchase {{Order Number}},ORDER,track_order,ORDER,ORDER,valid,1.0499663999653421,402,5
+help me switch to the freemium  account,ACCOUNT,switch_account,SUBSCRIPTION,SUBSCRIPTION,valid,1.151809000002686,403,7
+help to use the pro profile,ACCOUNT,switch_account,ACCOUNT,ACCOUNT,valid,1.3364418999990448,399,5
+I don't know what I have to do to sign up to your newsletter,SUBSCRIPTION,newsletter_subscription,SUBSCRIPTION,SUBSCRIPTION,valid,1.2555584000074305,407,7
+i do not nkow how to see the early termination penalty,CANCEL,check_cancellation_fee,CANCEL,CANCEL,valid,1.0326147000305355,405,6
+i do not know how to change to the {{Account Category}} account,ACCOUNT,switch_account,ACCOUNT,ACCOUNT,valid,1.2845987999462523,407,5
+want help writing an comment for your services,FEEDBACK,review,FEEDBACK,FEEDBACK,valid,1.200818800018169,401,6
+do uhave an e-mnail to send feedback about a service,FEEDBACK,review,CONTACT,CONTACT,valid,1.0087767000077292,407,5
+assistance to inform of registration problems,ACCOUNT,registration_problems,ACCOUNT,ACCOUNT,valid,1.0274607000174,400,5
+need to get in touch with customer assistance how to do it,CONTACT,contact_customer_service,CONTACT,CONTACT,valid,1.0024954000255093,405,5
+I want help seeing how soon can I expect the purchase,DELIVERY,delivery_period,DELIVERY,DELIVERY,valid,1.0940868000034243,404,6
+i want help informing of troubles with online payment,PAYMENT,payment_issue,PAYMENT,PAYMENT,valid,1.0270794000243768,402,6
+help me talking with a live agent,CONTACT,contact_human_agent,CONTACT,CONTACT,valid,1.1476467999746092,400,5
+correcting data on gold account,ACCOUNT,edit_account,ACCOUNT,ACCOUNT,valid,1.0926572000025772,399,5
+I do not know how I could make a consumer claim,FEEDBACK,complaint,CONTACT,CONTACT,valid,1.044277700013481,404,5
+can i inform of an issue with a registration,ACCOUNT,registration_problems,ACCOUNT,ACCOUNT,valid,2.977459399960935,402,106
+I want help cancelling my company newsletter subscription,SUBSCRIPTION,newsletter_subscription,CANCEL,CANCEL,valid,1.0574299999861978,401,6
+uhave a method to leave an opinion about ur services,FEEDBACK,review,FEEDBACK,FEEDBACK,valid,1.3958362999837846,404,6
+tell me about cancel my company newsletter subscription,SUBSCRIPTION,newsletter_subscription,CANCEL,CANCEL,valid,1.072537400003057,401,6
+i don know what to do to buy some of ur product,ORDER,place_order,ORDER,ORDER,valid,1.4477353999973275,405,5
+help seeing what hours i can call customer support,CONTACT,contact_customer_service,CONTACT,CONTACT,valid,1.1744596000062302,402,5
+tell me about canceling the newsletter subscription,SUBSCRIPTION,newsletter_subscription,CANCEL,CANCEL,valid,1.16420899995137,401,6
+help me see ur allowed payment optyions,PAYMENT,check_payment_methods,PAYMENT,PAYMENT,valid,1.4292307999567129,402,6
+i have to list ur accepted payment options how to do it,PAYMENT,check_payment_methods,PAYMENT,PAYMENT,valid,1.1446572000277229,405,6
+"I have to talk to customer assistance, I need help",CONTACT,contact_customer_service,CONTACT,CONTACT,valid,1.0703447999549098,404,5
+assistance creating a platinum account,ACCOUNT,create_account,ACCOUNT,ACCOUNT,valid,1.3503160999971442,399,5
+want help sending some feedback for your prfoducts,FEEDBACK,review,FEEDBACK,FEEDBACK,valid,1.147416100022383,404,6
+check in which cases can I ask for a fucking reimbursement,REFUND,check_refund_policy,REFUND,REFUND,valid,1.0198811999871396,404,6
+change information on gold account,ACCOUNT,edit_account,ACCOUNT,ACCOUNT,valid,1.3078015000210144,398,5
+wanna see the early termination charge,CANCEL,check_cancellation_fee,CANCEL,CANCEL,valid,1.7073008000152186,400,29
+I want to check in what cases can I request refunds,REFUND,check_refund_policy,REFUND,REFUND,valid,0.9993096999824047,404,6
+help to write an opinion for ur company,FEEDBACK,review,FEEDBACK,FEEDBACK,valid,1.0882646999671124,401,6
+want assistance recovering my account PIN code,ACCOUNT,recover_password,ACCOUNT,ACCOUNT,valid,1.1275640999665484,400,5
+i dont know what to do to switch to the {{Account Type}} account,ACCOUNT,switch_account,ACCOUNT,ACCOUNT,valid,1.0198537000105716,408,5
+how do I use the premium profile?,ACCOUNT,switch_account,ACCOUNT,ACCOUNT,valid,2.4619968999759294,400,35
+help to see at what time I can contact customer service,CONTACT,contact_customer_service,CONTACT,CONTACT,valid,1.4489990000147372,404,5
+where could I file a consumer claim against your company?,FEEDBACK,complaint,CONTACT,CONTACT,valid,1.207554100023117,403,5
+help me to see what hours I can reach customer support,CONTACT,contact_customer_service,CONTACT,CONTACT,valid,1.0704197000013664,404,5
+what do I need to do to see the compensation current status?,REFUND,track_refund,REFUND,REFUND,valid,1.1022469999734312,405,6
+i want help leaving feedback about a service,FEEDBACK,review,FEEDBACK,FEEDBACK,valid,1.1424543000175618,401,6
+I need assistance to file a consumer complaint,FEEDBACK,complaint,FEEDBACK,FEEDBACK,valid,1.4824232999817468,401,30
+I want assistance informing of an error with payments,PAYMENT,payment_issue,PAYMENT,PAYMENT,valid,1.1621608000132255,402,6
+where do I see how long it takes for the purchase to arrive?,DELIVERY,delivery_period,DELIVERY,DELIVERY,valid,1.0293204999761656,406,6
+how can i chat with a live agent,CONTACT,contact_human_agent,CONTACT,CONTACT,valid,0.9891023999662139,401,5
+help me check the shipment options,DELIVERY,delivery_options,SHIPPING,SHIPPING,valid,1.1265764000127092,399,6
+need assistance to see the eta of purchase {{Order Number}},ORDER,track_order,DELIVERY,DELIVERY,valid,1.041721400048118,404,6
+need assistance cancelling my subscription to ur newsletter,SUBSCRIPTION,newsletter_subscription,CANCEL,CANCEL,valid,0.9979816999984905,401,6
+assistance changing to the {{Account Type}} account,ACCOUNT,switch_account,ACCOUNT,ACCOUNT,valid,1.0124752999981865,403,5
+"I no longer make use of my {{Account Category}} account, help me close it",ACCOUNT,delete_account,ACCOUNT,ACCOUNT,valid,1.1036168999853544,410,5
+can ya tell me more about changing the address,SHIPPING,change_shipping_address,ACCOUNT,ACCOUNT,valid,1.1627930999966338,402,5
+what do i need to do to get my bill from {{Person Name}},INVOICE,get_invoice,INVOICE,INVOICE,valid,1.1135107000009157,407,6
+can ya help me speaking to someone,CONTACT,contact_human_agent,CONTACT,CONTACT,valid,1.2463104999624193,400,5
+assistance to see the goddamn termination penalty,CANCEL,check_cancellation_fee,CANCEL,CANCEL,valid,1.022887900006026,403,6
+can I unsubscribe to your corporate newsletter?,SUBSCRIPTION,newsletter_subscription,SUBSCRIPTION,SUBSCRIPTION,valid,0.9753625000012107,400,7
+I can't pay  for order {{Order Number}},ORDER,cancel_order,PAYMENT,PAYMENT,valid,1.1476567999925464,402,6
+I'm extremely unhapp with ur services help to make a claim,FEEDBACK,complaint,FEEDBACK,FEEDBACK,valid,1.1607886000419967,405,6
+need help with cancelliing order {{Order Number}},ORDER,cancel_order,CANCEL,CANCEL,valid,0.9144087000167929,403,6
+need to check when my parcel is gonna arrive help me,DELIVERY,delivery_period,DELIVERY,DELIVERY,valid,1.3880326999933459,404,6
+i try to leave feedback about a srrvice,FEEDBACK,review,FEEDBACK,FEEDBACK,valid,1.1159730000072159,403,6
+need  help seeing how soon can i expect my package,DELIVERY,delivery_period,DELIVERY,DELIVERY,valid,1.2419369000126608,404,6
+assistance informing of an error with a signup,ACCOUNT,registration_problems,ACCOUNT,ACCOUNT,valid,1.182767100050114,402,5
+I have a trouble entering a shipping address,SHIPPING,set_up_shipping_address,SHIPPING,SHIPPING,valid,1.2565481000347063,401,6
+I need help checking the allowed payment methods,PAYMENT,check_payment_methods,PAYMENT,PAYMENT,valid,1.073060600028839,401,6
+hsipping to {{Delivery Country}},DELIVERY,delivery_options,SHIPPING,SHIPPING,valid,1.1164395000087097,399,6
+wanna download my invoices from {{Person Name}} help me,INVOICE,get_invoice,INVOICE,INVOICE,valid,0.9716555000049993,405,6
+how could I use the {{Account Type}} profile?,ACCOUNT,switch_account,ACCOUNT,ACCOUNT,valid,1.1091713000205345,403,5
+i expect a rebate of {{Refund Amount}} dollars,REFUND,track_refund,REFUND,REFUND,valid,1.2788155999733135,403,6
+help me to check the withdrawal penalties,CANCEL,check_cancellation_fee,CANCEL,CANCEL,valid,2.4516134999576025,400,44
+help to check what hours I can call customer service,CONTACT,contact_customer_service,CONTACT,CONTACT,valid,1.044885500043165,403,5
+show me ur reimbursement policy,REFUND,check_refund_policy,REFUND,REFUND,valid,1.2155351999681443,398,6
+I don't know how I can obtain a refund,REFUND,get_refund,REFUND,REFUND,valid,1.1962327000219375,402,6
+where to buy some of your article?,ORDER,place_order,ORDER,ORDER,valid,1.0198183999746107,400,5
+check bill #85632,INVOICE,check_invoice,INVOICE,INVOICE,valid,1.0653182999812998,398,6
+what do I have to do to download invoice #85632?,INVOICE,get_invoice,INVOICE,INVOICE,valid,1.2635937999584712,405,6
+what do i need to do to reportt registration errors,ACCOUNT,registration_problems,CONTACT,CONTACT,valid,2.304525499988813,404,28
+i have to contact customer assistance how to do it,CONTACT,contact_customer_service,CONTACT,CONTACT,valid,0.9923600999754854,403,5
+I can't see the status of my subscription to your newsletter,SUBSCRIPTION,newsletter_subscription,SUBSCRIPTION,SUBSCRIPTION,valid,1.1133850999758579,404,7
+I have a question about a password recovery,ACCOUNT,recover_password,ACCOUNT,ACCOUNT,valid,1.0465868000173941,401,5
+could utell me more abouut creating a {{Account Type}} account,ACCOUNT,create_account,ACCOUNT,ACCOUNT,valid,1.1292608000221662,408,5
+I cannot know if there are any updates on my damn refund,REFUND,track_refund,REFUND,REFUND,valid,1.0484685999690555,405,6
+how do i sett up my fucking delivery address,SHIPPING,set_up_shipping_address,DELIVERY,DELIVERY,valid,4.135926799965091,402,53
+I do not know what I have to do to reset my user PIN code,ACCOUNT,recover_password,ACCOUNT,ACCOUNT,valid,1.012450800044462,408,5
+can ya help me change to the platinum account,ACCOUNT,switch_account,SUBSCRIPTION,SUBSCRIPTION,valid,1.163457099988591,402,7
+help me to see at what time customer support available is,CONTACT,contact_customer_service,CONTACT,CONTACT,valid,1.0770236000535078,404,5
+I have a problem with the termination of my {{Account Type}} account,ACCOUNT,delete_account,CANCEL,CANCEL,valid,1.0482792999828234,407,6
+can you help me check the termination penalty?,CANCEL,check_cancellation_fee,CANCEL,CANCEL,valid,1.0001035000314005,401,6
+where to recover the key of my user,ACCOUNT,recover_password,ACCOUNT,ACCOUNT,valid,1.065366399998311,401,5
+I need assistance shopping a few of your item,ORDER,place_order,ORDER,ORDER,valid,0.9931102999835275,402,5
+I have an error changing the delivery address,SHIPPING,change_shipping_address,ORDER,ORDER,valid,2.745386300026439,401,50
+want help submitting another bloody shipping address,SHIPPING,set_up_shipping_address,SHIPPING,SHIPPING,valid,3.002635500044562,400,54
+update shipping address,SHIPPING,change_shipping_address,SHIPPING,SHIPPING,valid,3.0827187000541016,396,52
+can you help me to check the bills from {{Person Name}}?,INVOICE,check_invoice,INVOICE,INVOICE,valid,1.0690827000071295,406,6
+where could I edit the address?,SHIPPING,change_shipping_address,ACCOUNT,ACCOUNT,valid,1.1288546999567188,399,5
+where do I check the payment modalities?,PAYMENT,check_payment_methods,PAYMENT,PAYMENT,valid,1.3587925999891013,400,6
+editing informaqtion on pro account,ACCOUNT,edit_account,ACCOUNT,ACCOUNT,valid,1.0439675999805331,400,5
+I need help seeing your refund policy,REFUND,check_refund_policy,REFUND,REFUND,valid,1.324891900003422,400,6
+I expect an rebate of {{Refund Amount}} dollars,REFUND,track_refund,REFUND,REFUND,valid,1.0116978000150993,403,6
+i cannot pseak to an operator,CONTACT,contact_human_agent,CONTACT,CONTACT,valid,1.1978353000013158,400,5
+help to see the current status of purchase {{Order Number}},ORDER,track_order,ORDER,ORDER,valid,0.956813000026159,404,5
+"I want to set up a new delivery address, how do I do it?",SHIPPING,set_up_shipping_address,ACCOUNT,ACCOUNT,valid,1.0281722000217997,408,5
+new {{Account Type}} account,ACCOUNT,create_account,ACCOUNT,ACCOUNT,valid,1.2506273000035435,399,5
+get invoice,INVOICE,get_invoice,INVOICE,INVOICE,valid,1.0201244000345469,395,6
+is it possible to track purchase {{Order Number}}?,ORDER,track_order,ORDER,ORDER,valid,0.9615047000115737,403,5
+"I have to get the bill from {{Person Name}}, how to do it?",INVOICE,get_invoice,INVOICE,INVOICE,valid,1.0783391000004485,408,6
+I call to download the invoice #37777,INVOICE,get_invoice,INVOICE,INVOICE,valid,1.055574300000444,402,6
+is there an address to send feedback for ur services,FEEDBACK,review,CONTACT,CONTACT,valid,3.149383099982515,403,97
+need to check how long refunds take how can i do it,REFUND,check_refund_policy,REFUND,REFUND,valid,1.0100352999870665,405,6
+i need assistance talking with an agent,CONTACT,contact_human_agent,CONTACT,CONTACT,valid,1.2513264000299387,400,5
+is there a section to send feedback about a service?,FEEDBACK,review,FEEDBACK,FEEDBACK,valid,2.2817557000089437,403,25
+I want assistance seeing when my item is going to arrive,DELIVERY,delivery_period,DELIVERY,DELIVERY,valid,0.9798227000283077,404,6
+tracking order,ORDER,track_order,ORDER,ORDER,valid,1.062579600024037,395,5
+updating information on {{Account Type}} account,ACCOUNT,edit_account,ACCOUNT,ACCOUNT,valid,1.0690929000265896,402,5
+need help asking for a reimbursement ofmy money,REFUND,get_refund,REFUND,REFUND,valid,1.0860644000349566,402,6
+problem with adding a product to order {{Order Number}},ORDER,change_order,ORDER,ORDER,valid,1.1731677999487147,403,5
+can yaa help me talking with a live agent,CONTACT,contact_human_agent,CONTACT,CONTACT,valid,0.9728771000518464,403,5
+how can I check the status of purchase {{Order Number}}?,ORDER,track_order,ORDER,ORDER,valid,1.1598910000175238,405,5
+is it possible to talk to customer assistance?,CONTACT,contact_customer_service,CONTACT,CONTACT,valid,1.0536846999893896,401,5
+I am trying to find information about a {{Account Type}} account removal,ACCOUNT,delete_account,ACCOUNT,ACCOUNT,valid,0.9998522000387311,407,5
+"I have to see your available payment options, I need help",PAYMENT,check_payment_methods,PAYMENT,PAYMENT,valid,1.098480099986773,405,6
+new freemium account for wife,ACCOUNT,create_account,ACCOUNT,ACCOUNT,valid,1.0070339000085369,400,5
+changing data on premium account,ACCOUNT,edit_account,ACCOUNT,ACCOUNT,valid,1.0021340000093915,398,5
+i dont know how to ask for a refund of my money,REFUND,get_refund,REFUND,REFUND,valid,0.9898671000264585,405,6
+is there a way to submit bloody feedback for a product?,FEEDBACK,review,FEEDBACK,FEEDBACK,valid,1.025872700032778,404,6
+i dont know what i have to do to lodge as consumer claim,FEEDBACK,complaint,CONTACT,CONTACT,valid,1.00330889999168,406,5
+I need support modifying the address,SHIPPING,change_shipping_address,ACCOUNT,ACCOUNT,valid,1.166490099974908,399,5
+how can i inform of problems with online payment,PAYMENT,payment_issue,PAYMENT,PAYMENT,valid,3.418697799963411,402,98
+help with payment,PAYMENT,payment_issue,PAYMENT,PAYMENT,valid,0.9554809000110254,396,6
+where do i lodge an consumer claim,FEEDBACK,complaint,CONTACT,CONTACT,valid,0.9957073000259697,400,5
+do you have an address to leave a comment about a service?,FEEDBACK,review,CONTACT,CONTACT,valid,1.180038099992089,405,5
+want help to get my invoices from {{Person Name}},INVOICE,get_invoice,INVOICE,INVOICE,valid,1.0269976999843493,403,6
+help to speak with somebody,CONTACT,contact_human_agent,CONTACT,CONTACT,valid,0.9607985999900848,398,5
+can uhelp me seethe ETA of order {{Order Number}},ORDER,track_order,DELIVERY,DELIVERY,valid,1.0747991999960504,405,6
+I try to check the payment modalities,PAYMENT,check_payment_methods,PAYMENT,PAYMENT,valid,1.0916485999478027,400,6
+can uhelp me to restore the access key ofmy account,ACCOUNT,recover_password,ACCOUNT,ACCOUNT,valid,1.2745085000060499,405,5
+"I would like to edit my goddamn user, I need help",ACCOUNT,edit_account,ACCOUNT,ACCOUNT,valid,1.1177341000293382,407,5
+I need help to report a payment problem,PAYMENT,payment_issue,PAYMENT,PAYMENT,valid,1.0780306000378914,401,6
+how can i swap something of  order {{Order Number}},ORDER,change_order,ORDER,ORDER,valid,1.0293792000156827,404,5
+there are errors setting up the new shipping address,SHIPPING,set_up_shipping_address,ACCOUNT,ACCOUNT,valid,1.0232796999625862,402,5
+I do not know how to sign up to the newsletter,SUBSCRIPTION,newsletter_subscription,SUBSCRIPTION,SUBSCRIPTION,valid,1.2434787999955006,404,7
+I am trying to purchase a product,ORDER,place_order,ORDER,ORDER,valid,0.9526295000105165,400,5
+help me locating purchase {{Order Number}},ORDER,track_order,ORDER,ORDER,valid,1.0609221000340767,400,5
+I'd like to soeak with customer assistance could uhelp me,CONTACT,contact_customer_service,CONTACT,CONTACT,valid,0.9749875000561588,405,5
+assistance to leave some feedback about a service,FEEDBACK,review,FEEDBACK,FEEDBACK,valid,1.0676766000106,402,6
+wanna switch some articles of order {{Order Number}} help me,ORDER,change_order,ORDER,ORDER,valid,0.9740550999995321,406,5
+need assistance opening a pro account for my daughter,ACCOUNT,create_account,ACCOUNT,ACCOUNT,valid,0.9435799000202678,402,5
+assistance seeing how long it takes for my parcel to arrive,DELIVERY,delivery_period,DELIVERY,DELIVERY,valid,1.1565062999725342,405,6
+I do not know what I need to do to create a {{Account Category}} account,ACCOUNT,create_account,ACCOUNT,ACCOUNT,valid,0.9862229999853298,410,5
+see the bill #85632,INVOICE,check_invoice,INVOICE,INVOICE,valid,1.0893973000347614,399,6
+i do not know how to get a rebate of money,REFUND,get_refund,REFUND,REFUND,valid,1.1551822000183165,404,6
+"the shipping address changed, how can I correct it?",SHIPPING,change_shipping_address,SHIPPING,SHIPPING,valid,2.789519999991171,403,43
+check the bill from {{Person Name}},INVOICE,check_invoice,INVOICE,INVOICE,valid,1.013747900025919,400,6
+open freemium account,ACCOUNT,create_account,ACCOUNT,ACCOUNT,valid,1.4293831000104547,398,5
+where to notify of problems with online payment?,PAYMENT,payment_issue,CONTACT,CONTACT,valid,1.0936759000178427,401,5
+find information about opening {{Account Type}} accounts,ACCOUNT,create_account,ACCOUNT,ACCOUNT,valid,1.0527360999840312,402,5
+"I have to sign up to your corporate newsletter, help me",SUBSCRIPTION,newsletter_subscription,SUBSCRIPTION,SUBSCRIPTION,valid,1.26708520000102,405,7
+change to pro account,ACCOUNT,switch_account,SUBSCRIPTION,SUBSCRIPTION,valid,1.091975099989213,397,7
+i need help rstoring the key of my profile,ACCOUNT,recover_password,ACCOUNT,ACCOUNT,valid,1.188628299976699,403,5
+could you help me to write an opinion for your company?,FEEDBACK,review,FEEDBACK,FEEDBACK,valid,1.0214625000371598,404,6
+I need assistance to demand compensations of my money,REFUND,get_refund,REFUND,REFUND,valid,1.0817907000309788,403,6
+I don't know how I can leave feedback for your company,FEEDBACK,review,FEEDBACK,FEEDBACK,valid,3.122321299975738,404,43
+I do not know what I have to do to remove a damn {{Account Type}} account,ACCOUNT,delete_account,ACCOUNT,ACCOUNT,valid,1.4943213999504223,411,5
+I want to check when my item is going to arrivd,DELIVERY,delivery_period,DELIVERY,DELIVERY,valid,1.438279699999839,405,6
+i have paid {{Currency Symbol}}{{Refund Amount}} for this item help me to receive a refund,REFUND,get_refund,REFUND,REFUND,valid,1.3217714999918826,412,6
+help to see in what cases can I ask for my money back,REFUND,check_refund_policy,REFUND,REFUND,valid,1.2636713000247255,406,6
+I do not know how to see the termination fee,CANCEL,check_cancellation_fee,CANCEL,CANCEL,valid,1.2026265999884345,403,6
+want help to write a review for your services,FEEDBACK,review,FEEDBACK,FEEDBACK,valid,1.1024693000363186,402,6
+need to modify my delivery address,SHIPPING,change_shipping_address,ORDER,ORDER,valid,1.0456131999962963,399,5
+i need assistance to check the status of order {{Order Number}},ORDER,track_order,ORDER,ORDER,valid,1.4938687999965623,405,5
+where to get a rebate?,REFUND,get_refund,REFUND,REFUND,valid,1.075766800029669,398,6
+I want to see your  refund policy,REFUND,check_refund_policy,REFUND,REFUND,valid,1.3008474000380374,401,6
+I do not know what to do to submit feedback,FEEDBACK,review,FEEDBACK,FEEDBACK,valid,1.1683143000118434,403,6
+where can i submit a new delivery address,SHIPPING,set_up_shipping_address,SHIPPING,SHIPPING,valid,3.226026299991645,401,63
+do ya ship toHungary,DELIVERY,delivery_options,SHIPPING,SHIPPING,valid,1.0133530999883078,399,6
+I don't know how I can check the rebate status,REFUND,track_refund,REFUND,REFUND,valid,1.0670133999665268,403,6
+i have got to receive rebates,REFUND,get_refund,REFUND,REFUND,valid,1.095827699988149,399,6
+I'm looking for the options for delivery can i get some help,DELIVERY,delivery_options,SHIPPING,SHIPPING,valid,1.2576965999905951,405,6
+i have an issue submitting the new delivery address,SHIPPING,set_up_shipping_address,DELIVERY,DELIVERY,valid,1.8376687999698333,402,44
+I'm trying to retrieve the pas of my user profile,ACCOUNT,recover_password,ACCOUNT,ACCOUNT,valid,0.9921551999868825,403,5
+i have to check the withdrawal charge,CANCEL,check_cancellation_fee,PAYMENT,PAYMENT,valid,1.15673990000505,400,6
+how to check how soon can I expect the order?,DELIVERY,delivery_period,DELIVERY,DELIVERY,valid,1.0689353999914601,403,6
+where do I see what options for delivery you offer?,DELIVERY,delivery_options,SHIPPING,SHIPPING,valid,1.112559599976521,403,6
+what do i need to do to create a {{Account Type}} account for my dad,ACCOUNT,create_account,ACCOUNT,ACCOUNT,valid,1.233900299994275,410,5
+help me to see at what time customer service available is,CONTACT,contact_customer_service,CONTACT,CONTACT,valid,1.0410078999702819,404,5
+help acquiring some items,ORDER,place_order,ORDER,ORDER,valid,0.9844843000173569,397,5

@@ -64,34 +64,29 @@ The final model was trained using the training dataset and saved as:
 
 ## 4. Approach 2: Zero-Shot LLM Classification
 
-The zero-shot approach uses the Groq API with the model:
+The zero-shot approach uses the OpenRouter API with the model:
+openai/gpt-6.2-sol
 
-`openai/gpt-oss-120b`
+The LLM receives the available ticket categories, their definitions, and the customer support ticket to classify.
 
-The prompt contains:
+No labelled ticket examples are provided in the zero-shot prompt.
 
-- The available ticket categories.
-- Definitions explaining each category.
-- The customer support ticket to classify.
-- Instructions to return one valid category.
+The model's response is extracted and validated against the list of 11 allowed categories. Responses that do not match a valid category are counted as invalid predictions.
 
-No labelled ticket examples are included in the zero-shot prompt.
-
-The model's response is parsed and checked against the list of allowed categories. Responses that do not match a valid category are counted as invalid predictions.
+The OpenRouter API connection is implemented separately in src/app/llm.py and reused by both zero-shot and few-shot classification.
 
 ## 5. Approach 3: Few-Shot LLM Classification
 
-The few-shot approach uses the same Groq model:
+The few-shot approach uses the same OpenRouter model:
+openai/gpt-6.2-sol
 
-`openai/gpt-oss-120b`
+Unlike zero-shot classification, the few-shot prompt includes labelled examples selected from train.csv.
+A total of 33 labelled examples are used, with three examples for each of the 11 categories.
 
-Unlike zero-shot classification, the few-shot prompt includes labelled examples selected from `train.csv`.
+The selected examples are reused when classifying the test tickets. The model uses these examples as contextual guidance to classify new tickets.
+This is an example of in-context learning; the model's underlying weights are not fine-tuned or updated.
+The same evaluation dataset is used to compare the zero-shot and few-shot approaches.
 
-A total of 33 labelled examples were prepared, with three examples for each of the 11 categories.
-
-The LLM uses these examples as contextual guidance when classifying a new ticket. This is in-context learning; the model's underlying weights are not fine-tuned or updated.
-
-The evaluation was completed for the same first tickets used in the baseline and zero-shot comparison.
 
 ## 6. Results
 
@@ -100,14 +95,19 @@ The evaluation was completed for the same first tickets used in the baseline and
 All three approaches were evaluated on the same  rows of `test_llm.csv`.
 
 | Approach                      | Accuracy | Macro F1 | Invalid Outputs  | Cost per 1,000 Tickets 
-| TF-IDF + Logistic Regression  | 99.33%   | 0.9935   |                2 |  Approximately $0 in API cost 
-| Zero-shot LLM                 | 81.88%   | 0.7686   |                4 |  Approximately $0.26 
-| Few-shot LLM                  | 96.64%   | 0.9607   |                1 |  Approximately $0.45
+| TF-IDF + Logistic Regression  | 99.60%   | 0.9967	  |                0 |  0
+| Zero-shot LLM                 | 83.80%   | 0.8090   |                0 |  Approximately $0.91 
+| Few-shot LLM                  | 97.20%   | 0.9683	  |                0 |  Approximately $2.25
 
 ## 7. Error Analysis
 
 Error analysis was performed using the incorrect predictions from each approach.
 The analysis focuses on recurring category-confusion patterns and invalid LLM responses.
+
+|Approach	                    |Total Tickets	|Correct Predictions |Incorrect Predictions	|Invalid Outputs
+|TF-IDF + Logistic Regression	|          500	|               498	 |                  2	|             0
+|Zero-shot LLM	                |          500	|               419	 |                 81	|             0
+|Few-shot LLM	                |          500	|               486	 |                 14	|             0
 
 ### TF-IDF + Logistic Regression
 

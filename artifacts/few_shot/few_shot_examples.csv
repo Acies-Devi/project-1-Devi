@@ -1,0 +1,34 @@
+text,label
+"I want to edit my account, could I get some help?",ACCOUNT
+can ya help me to change to the gold account,ACCOUNT
+where can i report registration errors,ACCOUNT
+I do not know how I can see the cancellation fees,CANCEL
+I need to check the early termination fee,CANCEL
+help seeing the early termination fee,CANCEL
+i dont know what to do to chat with a fucking assistant,CONTACT
+I need assistance speaking with an operator,CONTACT
+could I talk to someone?,CONTACT
+assistance to see how soon can I expect my shipment,DELIVERY
+checking the shipment options,DELIVERY
+can you help me to see what shipment methods I can choose?,DELIVERY
+help to file a consumer claim,FEEDBACK
+help me lodge a consumer claim against ur organization,FEEDBACK
+is there an address to send a review about ur company,FEEDBACK
+how can i give a quick look at my bills from {{Person Name}},INVOICE
+wanna get the bil from {{Person Name}} will uhelp me,INVOICE
+find the bill #37777,INVOICE
+is it possible to cancel order {{Order Number}} ?,ORDER
+help purchasing some bloody articles,ORDER
+is it possible to purchase an article?,ORDER
+help me to list ur fucking payment modalities,PAYMENT
+I want help notifying of troubles with online paymnet,PAYMENT
+I don't know what to do to see the available payment methods,PAYMENT
+assistance to check in whih cases can I ask for refunds,REFUND
+"I hav to see your refund policy, how can I do it?",REFUND
+how can I get refunds?,REFUND
+support setting a shipping dadress up,SHIPPING
+i need assistance changing the delivery address,SHIPPING
+supports trying to modify theaddress,SHIPPING
+"I have got to subscribe to the newsletter, I need assistance",SUBSCRIPTION
+"I have to sign up to the newsletter, I need help",SUBSCRIPTION
+I want information about the subscription to your newsletter,SUBSCRIPTION

@@ -1,0 +1,15 @@
+text,label,intent,raw_response,predicted_label,status,latency_seconds,input_tokens,output_tokens
+i want information about the termination of my pro account,ACCOUNT,delete_account,CANCEL,CANCEL,valid,0.9715729000163265,1023,6
+have a problem with the termination of a {{Account Type}} account,ACCOUNT,delete_account,CANCEL,CANCEL,valid,1.6428771000355482,1026,6
+i need assistance checking the ETA of the purchase {{Order Number}},ORDER,track_order,DELIVERY,DELIVERY,valid,2.586005999997724,1025,6
+I need information about the cancellation of a {{Account Type}} account,ACCOUNT,delete_account,CANCEL,CANCEL,valid,1.117080600000918,1026,6
+help checking the ETA of the purchase {{Order Number}},ORDER,track_order,DELIVERY,DELIVERY,valid,1.201462300028652,1023,6
+have a problem with the cancellation of my gold account,ACCOUNT,delete_account,CANCEL,CANCEL,valid,1.150922000000719,1023,6
+see the ETA of purchase {{Order Number}},ORDER,track_order,DELIVERY,DELIVERY,valid,1.2530705999815837,1021,6
+i need information about the termination of a {{Account Category}} acount,ACCOUNT,delete_account,CANCEL,CANCEL,valid,1.1042395000113174,1027,6
+need assistance to see the eta of purchase {{Order Number}},ORDER,track_order,DELIVERY,DELIVERY,valid,1.017365499981679,1024,6
+I can't pay  for order {{Order Number}},ORDER,cancel_order,PAYMENT,PAYMENT,valid,0.9792293000500649,1022,6
+hsipping to {{Delivery Country}},DELIVERY,delivery_options,SHIPPING,SHIPPING,valid,1.0403704000054859,1019,6
+I have a problem with the termination of my {{Account Type}} account,ACCOUNT,delete_account,CANCEL,CANCEL,valid,1.0610572999576107,1027,6
+can uhelp me seethe ETA of order {{Order Number}},ORDER,track_order,DELIVERY,DELIVERY,valid,1.1791881000390276,1025,6
+do ya ship toHungary,DELIVERY,delivery_options,SHIPPING,SHIPPING,valid,1.030180100002326,1019,6

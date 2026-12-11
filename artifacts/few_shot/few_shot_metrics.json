@@ -1,0 +1,102 @@
+{
+    "approach": "few_shot",
+    "model": "openai/gpt-6.2-sol",
+    "examples_per_label": 3,
+    "total_few_shot_examples": 33,
+    "total_tickets": 500,
+    "correct_predictions": 486,
+    "invalid_predictions": 0,
+    "accuracy": 0.972,
+    "macro_precision": 0.9594032994032994,
+    "macro_recall": 0.9811710014584346,
+    "macro_f1": 0.9683080606018767,
+    "average_latency_seconds": 1.1121659924010747,
+    "median_latency_seconds": 1.0744429499900434,
+    "p95_latency_seconds": 1.3112595349957699,
+    "total_input_tokens": 511371,
+    "total_output_tokens": 2883,
+    "estimated_total_cost_usd": null,
+    "estimated_cost_per_1000_tickets_usd": null,
+    "classification_report": {
+        "ACCOUNT": {
+            "precision": 1.0,
+            "recall": 0.9454545454545454,
+            "f1-score": 0.9719626168224299,
+            "support": 110.0
+        },
+        "CANCEL": {
+            "precision": 0.76,
+            "recall": 1.0,
+            "f1-score": 0.8636363636363636,
+            "support": 19.0
+        },
+        "CONTACT": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 41.0
+        },
+        "DELIVERY": {
+            "precision": 0.8648648648648649,
+            "recall": 0.9411764705882353,
+            "f1-score": 0.9014084507042254,
+            "support": 34.0
+        },
+        "FEEDBACK": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 41.0
+        },
+        "INVOICE": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 37.0
+        },
+        "ORDER": {
+            "precision": 1.0,
+            "recall": 0.90625,
+            "f1-score": 0.9508196721311475,
+            "support": 64.0
+        },
+        "PAYMENT": {
+            "precision": 0.9761904761904762,
+            "recall": 1.0,
+            "f1-score": 0.9879518072289156,
+            "support": 41.0
+        },
+        "REFUND": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 53.0
+        },
+        "SHIPPING": {
+            "precision": 0.9523809523809523,
+            "recall": 1.0,
+            "f1-score": 0.975609756097561,
+            "support": 40.0
+        },
+        "SUBSCRIPTION": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 20.0
+        },
+        "accuracy": 0.972,
+        "macro avg": {
+            "precision": 0.9594032994032994,
+            "recall": 0.9811710014584346,
+            "f1-score": 0.9683080606018767,
+            "support": 500.0
+        },
+        "weighted avg": {
+            "precision": 0.975928906048906,
+            "recall": 0.972,
+            "f1-score": 0.9727114788803665,
+            "support": 500.0
+        }
+    },
+    "total_experiment_time_seconds": 556.7372750000213
+}
